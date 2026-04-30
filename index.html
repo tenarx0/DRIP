@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DRIP — Modern clothing for modern lives. Shop tops, bottoms, outerwear, dresses, and accessories." />
+  <title>DRIP</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/nav.css" />
+  <link rel="stylesheet" href="css/home.css" />
+  <link rel="stylesheet" href="css/shop.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+
+  <div id="app-nav"></div>
+
+  <main id="app-main">
+
+    <div id="page-home"     class="page"></div>
+    <div id="page-shop"     class="page"></div>
+    <div id="page-product"  class="page"></div>
+    <div id="page-cart"     class="page"></div>
+    <div id="page-checkout" class="page"></div>
+    <div id="page-auth"     class="page"></div>
+    <div id="page-account"  class="page"></div>
+    <div id="page-account-orders" class="page"></div>
+    <div id="page-wishlist" class="page"></div>
+    <div id="page-dashboard" class="page"></div>
+
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/home.js"></script>
+  <script src="js/shop.js"></script>
+  <script src="js/product.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/account.js"></script>
+
+  <script>
+    (function () {
+      Store.init();
+      Nav.render();
+      Router.go("home");
+    })();
+  </script>
+
+</body>
+</html>
